@@ -315,7 +315,8 @@ class Sitemap2MD:
                 logger.debug(f'  with backend {backend} for {pdf_path}')
                 result = _make_converter(backend).convert(str(pdf_path))
                 if result.status in (ConversionStatus.SUCCESS, ConversionStatus.PARTIAL_SUCCESS):
-                    md_path.write_text(f'<!-- lastmod {lastmod} -->\n{result.document.export_to_markdown()}')
+                    md = result.document.export_to_markdown(compact_tables=True)
+                    md_path.write_text(f'<!-- lastmod {lastmod} -->\n{md}')
                     pdf_path.unlink()
                     return
                 logger.debug(f'convert: {pdf_path} failed with backend {backend} (status={result.status})')

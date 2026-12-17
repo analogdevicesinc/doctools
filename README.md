@@ -21,8 +21,8 @@ after a successful conversion.
 
 ## Requirements
 
-- Python 3.10+ with `docling` and `curl_cffi` installed (a local `.venv` is the
-  usual setup).
+- Python 3.10+ with `docling` (docling-core 2.62.0 or later) and `curl_cffi`
+  installed (a local `.venv` is the usual setup).
 - `wget` in `$PATH`.
 
 ## Usage
@@ -47,7 +47,9 @@ python sitemap_to_md.py --browser  # fetch PDFs with a browser
    (`<!-- lastmod YYYY-MM-DD -->`) matches the sitemap `lastmod` are skipped;
    everything else is (re)downloaded and converted.
 4. Conversion tries the docling backends in order (`dlparse_v4`, `dlparse_v1`,
-   `pypdfium2`) and keeps the first successful result.
+   `pypdfium2`) and keeps the first successful result. Tables are written
+   without column padding (`compact_tables=True`), which docling otherwise
+   adds to every cell and is about 40% of its output.
 
 ### Index
 
