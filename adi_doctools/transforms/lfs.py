@@ -1,4 +1,5 @@
 import re
+import subprocess
 from os import environ, path
 
 from docutils import nodes
@@ -92,7 +93,28 @@ def lfs_to_links_write_started(app, builder):
         del app.env.dlfiles[p]
 
 
+def lfs_pull_write_started(app, builder):
+    """Fetch git lfs pointers before copy_assets is called."""
+    from ..cli.aux_git import get_git_top_level, get_lfs_sha
+
+    srcdir = str(app.env.srcdir)
+    if not (top := get_git_top_level(srcdir)):
+        return
+    files = [path.relpath(path.join(srcdir, p), top)
+             for p in [*app.env.images, *app.env.dlfiles]
+             if get_lfs_sha(path.join(srcdir, p))]
+    if files:
+        logger.info(f"git lfs smudging file(s): {' '.join(files)}")
+        pull = subprocess.run(["git", "lfs", "pull", "-I", ",".join(files), "-X", ""],
+                              cwd=top, stderr=subprocess.PIPE, text=True, check=False)
+        if pull.returncode != 0:
+            logger.warning(f"git lfs pull failed with {pull.returncode}:\n"
+                           f"{pull.stderr.strip()}")
+
+
 def lfs_setup(app):
+    if "GIT_LFS_PULL" in environ and environ.get("GIT_LFS_SKIP_SMUDGE") != "1":
+        app.connect('write-started', lfs_pull_write_started)
     if "GIT_LFS_TO_LINKS" in environ:
         if "GIT_ORG_REPOSITORY" in environ and "GIT_BRANCH" in environ:
             app.add_post_transform(lfs_to_links)
