@@ -121,12 +121,12 @@ significantly reducing clone time and bandwidth usage.
       :no-path:
 
       # Still fetches with either set.
-      $git lfs pull -I pointer_file
+      $ git lfs pull -I pointer_file
       # Only fetches with --skip-smudge, skipped with GIT_LFS_SKIP_SMUDGE=1
-      $git lfs smudge < pointer_file > /tmp/file.png
+      $ git lfs smudge < pointer_file > /tmp/file.png
 
-The per-file fetch is triggered by a GET request, such as when opening the
-local server page in a browser, or by touching the watched source file.
+With ``--once``, all LFS pointers referenced in the build are pulled, unless
+``GIT_LFS_SKIP_SMUDGE=1``.
 
 The HTML GET request triggers a fetch for all Git LFS rules on the
 *.gitattributes* file, while a "touch" only works on file types that are

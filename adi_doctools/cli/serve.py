@@ -548,8 +548,9 @@ cwd = {cwd_display}""")
                 *confoverride_args,
                 "--warning-file", warn_file_name
             ]
+            env = {**environ, 'GIT_LFS_PULL': '1'} if self.once else None
             build = subprocess.run(cmd, cwd=directory, capture_output=not self.verbose,
-                                   stdin=subprocess.DEVNULL, check=False)
+                                   stdin=subprocess.DEVNULL, env=env, check=False)
             if build.returncode != 0:
                 self.build_returncode = build.returncode
             elif self.container:
