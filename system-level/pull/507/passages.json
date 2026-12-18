@@ -1,0 +1,558 @@
+{
+  "text": [
+    "- ADI DataX\u2122 Tools for Low Speed Mixed Signal System Design\n  This is a work in progress.\n",
+    "This tutorial walks you through running a servo motor control demo using the\nadi_iio ROS2 package. You\nwill use Docker to run the demo nodes, inspect the ROS2 system with standard\nCLI tools, and explore how the code maps IIO attributes to ROS2 topics and\nservices.\n\n> **Note**\n>\n> The `adi_iio` packa",
+    "- **Raspberry Pi 5** running ADI Kuiper Linux\n- **ADALM-LSMSPG** board connected to the Raspberry Pi via the 40-pin ribbon cable\n\n\n> **Note**\n>\n> This demo simulates servo motor control using readings from the AD5592r and\n> AD5593r. No actual servo motor hardware is required \u2014 the demo generates\n> p",
+    "- **Docker** and **Docker Compose** installed on the Raspberry Pi\n- Clone the adi_ros2 repository\n  and build the base Docker image:\n\n\n```bash\nanalog@analog:~$ git clone https://github.com/analogdevicesinc/adi_ros2.git\nanalog@analog:~$ cd adi_ros2\nanalog@analog:~/adi_ros2$ docker compose -f compose.",
+    "The ROS2 architecture separates device communication from application logic:\n\n![](https://media.githubusercontent.com/media/analogdevicesinc/system-level/workshops/just_enough_datax/docs/learning/tools_for_ls/ros2_integration/ros2_architecture.png)\n\n*Figure 1 ROS2 ADALM-LSMSPG architecture*\n\n\nThe `a",
+    "Before running ROS2, confirm that the ADALM-LSMSPG is properly connected and\nthe IIO devices are accessible. The Raspberry Pi should be running ADI Kuiper\nLinux with the ADALM-LSMSPG overlay configured (as described in the earlier\nsections of this tutorial).\n\nRun `iio_info` to verify the IIO context",
+    "The demo runs inside Docker containers, which bundle ROS2, the `adi_iio`\npackage, and all dependencies. This ensures a consistent environment without\nneeding to install ROS2 natively on the Raspberry Pi.\n\nNavigate to the example directory and build the image:\n\n```bash\nanalog@analog:~$ cd iio_ros2/ex",
+    "Launch the demo using Docker Compose:\n\n```bash\nanalog@analog:~/iio_ros2/examples/adalm_lsmspg/docker$ docker compose up\n```\n\n\nThis command reads the `compose.yml` file and starts two containers. Let\u2019s\nlook at what it does:\n\n```yaml\nservices:\n  adi_iio:\n    # ... build configuration ...\n    command: ",
+    "With the demo running, we can use standard ROS2 command-line tools to inspect\nthe system. Open a new terminal and start a shell inside the Docker environment:\n\n```bash\nanalog@analog:~/iio_ros2/examples/adalm_lsmspg/docker$ docker compose run --rm shell\n```\n\n\nThis drops you into a container with ROS2",
+    "When finished, stop the demo by pressing `Ctrl+C` in the terminal running\n`docker compose up`, or run the following from another terminal:\n\n```bash\nanalog@analog:~/iio_ros2/examples/adalm_lsmspg/docker$ docker compose down\n```\n\n\nThis stops and removes the containers. The Docker images remain cached ",
+    "The servo demo consists of three application nodes, each implemented as a\nPython ROS2 node. The source code is located in\nexamples/adalm_lsmspg/adalm_lsmspg/.\n",
+    "The `sweep_generator` node\n(sweep_generator.py)\ngenerates a sinusoidal position sweep from 0 to 180 degrees and publishes to\nthe `/servo/position_cmd` topic. The core logic computes the angle using a\nsine wave:\n\n```python\ndef timer_callback(self):\n    self.time_elapsed += self.timer_period\n\n    mid ",
+    "The `servo_commander` node\n(servo_commander.py)\nsubscribes to position commands and writes corresponding DAC values to the\nAD5592r. It demonstrates two key IIO service interactions:\n\n**Reading the DAC scale factor** \u2014 Before writing values, the node reads the\nscale attribute to convert millivolts to",
+    "The `servo_feedback` node\n(servo_feedback.py)\nreads ADC values from the AD5592r to simulate position and current feedback.\nIt subscribes to IIO attribute topics for continuous streaming:\n\n```python\nself.position_raw_sub = self.create_subscription(\n    String,\n    f\"{self.get_parameter('position_adc_",
+    "The key interaction with IIO happens through the `adi_iio_node` services:\n\n- `AttrReadString` \u2014 Read an attribute value (e.g., scale factors)\n- `AttrEnableTopic` \u2014 Enable streaming for an attribute (creates a\n  `<attr_path>/read` topic for inputs or `<attr_path>/write` for outputs)\n- `AttrDisableTop",
+    "|Aspect|Python (pyadi-iio)|MATLAB|ROS2|\n|**Use case**|Scripting, testing|Analysis, plots|Robotics, control|\n|**Architecture**|Single process|Single process|Distributed nodes|\n|**Real-time**|No|No|Soft real-time|\n|**Deployment**|Direct|MATLAB runtime|Docker/native|\n|**Integration**|Python ecosystem|M",
+    "Let\u2019s load up the pre-built ADALM-LSMSPG tinyiiod server.\nGo to ADALM-LSMSPG firmware (no-OS releases),\ndownload the adalm-lsmspg.zip file, and unzip to a convenient location. Shut\ndown your Raspberry Pi properly, then disconnect the 40-pin ribbon cable from the\nADALM-LSMSPG board. Install a MAX3266",
+    "> **Attention**\n>\n> Work-in-progress, not all content available at the\n> wiki\n> has been imported yet.\n\n\nSoftware, documentation and reference designs for Analog Devices\nproducts.\n\nThe System Level documentation provides developers using Analog Devices\nproducts with software and documentation, inclu",
+    "Reference Designs\n\nReference designs combining mixed signal hardware, software and\nalgorithms.\n\nProducts\n\nEvaluation boards, embedded processors and lab tools for hardware\ndevelopment.\n\nTools\n\nActive learning modules and debug adapters, with drivers and\nfirmware.\n\nADC Platforms\n\nIntegrated evaluatio",
+    "Kuiper\n\nDebian-based Linux distribution with tools and drivers for evaluation\nhardware.\n\nKernel and devicetrees\n\nBuild guides for the Linux kernel and devicetrees across supported\nplatforms.\n\nSoftware\n\nLibraries, toolboxes and applications for device control and data\nacquisition.\n",
+    "Tutorials & Workshops\n\nHands-on tutorials and workshops covering mixed signal basics and\nsystem design.\n\nUniversity Program\n\nLearning tools and practical courses for the next generation of design\nengineers.\n",
+    "> **Note**\n>\n> This is a work in progress.\n",
+    "ADI DataX\u2122 is a highly\nadaptable, open technology stack that bridges the gap between signal chains and\napplications across a wide range of processing platforms, operating systems, and\nsoftware ecosystems to enable physically intelligent systems.\n\nRather than being a single library or runtime, ADI Da",
+    "An Analog Devices product, reference design, or application example is \u201cEnabled\nby ADI DataX\u201d if you can follow one or more unbroken paths across\nFigure 1, where:\n\n- The compute platform is an easily available standard development board, or a\n  bespoke / custom board based on a standard platform\n- T",
+    "In this tutorial, we will help strategic and key customer Fred in the Shed\nInstruments, Inc. develop their first products:\n\n- A temperature sensor with options for local display and network connectivity\n- A handheld transistor curve tracer for the custom guitar pedal industry\n\n\nThe temperature senso",
+    "- Raspberry Pi 4, 400, 5 or 500; 2GB or greater RAM (for Linux examples). (Model 3B, 3BPlus will work, but you will want a 4, 400, 5, or 500 :-) )\n- 5V USB-C wall adapter for Raspberry Pi (micro USB for model 3)\n- 16GB (or larger) Class 10 (or faster) micro-SD card, with Kuiper installed\n- User inte",
+    "Since this tutorial is also designed to be presented as a live, hands-on\nworkshop, a slide deck is provided here:\n\n> **Download**\n>\n> `Tools for Low-Speed Mixed Signal System Design Slide Deck`\n\n\nA complete video run-through is also provided, either as a companion to\nfollowing the tutorial yourself,",
+    "While this is not intended to be a Python-centric workshop, it sort of ends up\nthat way by default because Python is so easy to use and flexible, so we use it\nas a tool througout. Even if you are not using Python in your end application,\nit often still makes sense as an intermediate tool during deve",
+    "A typical Linux-based software stack is shown in Figure 3.\nIt\u2019s pretty scary, even a relatively simple application exercises most of these\nlayers, and a full understanding of each and every layer is outside of the\nskillset of most engineers - including most software engineers. **And that\u2019s\nokay**.\n\n",
+    "As mentioned above, we\u2019re going to be building a prototype temperature sensor\nand transistor curve tracer. The temperature sensor is intended as an \u201cas simple\nas possible\u201d application. The temperature sensor IC itself is the ADT75, which\nhas cross-references from multiple manufacturers (all inferior",
+    "Talk about the importance of robust, long-term software support. Reference Free\nand Open-Source Software\u2014An Analog Devices Perspective\n\nLinks out to drivers on kernel.org\n",
+    "Let\u2019s actually build up a working prototype of these devices. We are going to\nstart with an entirely Linux-based flow, with all software running on the Linux\nmachine itself. Does this make sense when our product will ultimately be\ntargeting a low-cost microcontroller running bare-metal C? You bet! R",
+    "ADALM-LSMSPG overview, block diagram. Reference ADALM-LSMSPG User Guide\n",
+    "Boot the system, run:\n\n```none\niio_info\n```\n\n\nYou see the Raspberry Pi\u2019s cpu_thermal\nsensor, undervoltage warning comparator, but nothing else.\n",
+    "<<Point out to Kuiper, maybe refernce the ADALM-LSMSPG user guide>>\n\nFollow the instructions for downloading and installing ADI Kuiper\nLinux, and editing config.txt. The only difference is the device tree overlay to\nbe added to config.txt. For this exercise, Prepare an SD card with ADI Kuiper\nLinux ",
+    "Open a terminal and run the following command:\n\n```none\niio_info\n```\n\n\nagain. If all goes well, you should see a few pages of information about the\nAD5592r, AD5593r, LM75, and GPIOs.\n",
+    "The ADI IIO Oscilloscope is a cross platform GUI application for basic\ninteraction with IIO contexts such as evaluation boards running on standard\nplatforms, standalone modules such as the ADALM-Pluto or AD-JUPITER-EBZ\nsoftware-defined radio. The application supports plotting of the captured data\nin",
+    "Scopy is a multi-functional software toolset with full instrument support for\nthe ADALM2000 including oscilloscope, spectrum analyzer function generator,\nnetwork analyzer, and tools for digital debug. From Scopy version 2.0, it now\nsupports general-purpose interaction with IIO contexts, and largely ",
+    "Examine device tree overlay, include annotated figure from presentation.\n",
+    "Open up Thonny, and:\n\nrun lm75_example.py\n\nrun ad5592r_curve_tracer.py\n\nrun ad5592r_curve_tracer.py\n",
+    "As wonderful as Thonny is, it\u2019s often advantageious (or essential) to develop on\na much more powerful machine. While the temperature sensor requires little to no\nmath, and the curve tracer requires a tolerable amount of math, high-bandwidth,\nRF, and radar applications will push the Raspberry Pi\u2019s li",
+    "Of course we\u2019re not limited to Python! The libiio is written natively in C, so\nwe can write a simple C program that runs natively in Linux, on the Raspberry\nPi. In this section, we\u2019ll go through this process.\n\nContinue to C, C++ Tutorial\n",
+    "The LM75, AD5592r, and AD5593r are supported in ADI\u2019s MATLAB precision toolbox.\nIn this section, we\u2019ll work through porting the temperature sensor and curve\ntracer to MATLAB.\n\nContinue to MATLAB Tutorial\n",
+    "Prototyping in Linux is incredibly convenient - even if we didn\u2019t have pre-built\ndevice tree overlays for the ADALM-LSMSPG, it\u2019s not terribly difficult to create\nour own. And once the driver is bound, we can access the hardware via any of the\nlibiio supported language bindings. If the end applicatio",
+    "Once the hardware is validated using the tinyiiod server, the process of\nmigrating to a fully embedded system can begin. The no-OS's documentation\nis Analog Devices\u2019 bare metal framework for embedded systems, supporting Maxim\nand Analog Devices processors, as well as STM32, Raspberry Pi pico, AMD Xi",
+    "Zephyr is an open-source, scalable real-time operating system (RTOS) for\nresource-constrained embedded devices, providing a small-footprint kernel along\nwith integrated drivers, networking, security, and application services across a\nwide range of hardware architectures. Zephyr supports more than 10",
+    "While the previous exercises used Python and pyadi-iio, the IIO subsystem can\nalso be integrated with **ROS2** (Robot Operating System 2) for robotics and\nautomation applications. The adi_iio\nROS2 package provides a bridge between IIO devices and the ROS2 ecosystem,\nexposing device attributes as ROS",
+    "\u2026but I\u2019m Confused\u2026 No-OS means no Operating System, but we\u2019re using Kuiper\nLinux, and that\u2019s an Operating System. What gives?\n\nUnlike the IIO drivers used in the previous tutorial , which **require** the\nLinux kernel and operating system to function, No-OS provides a portable\nsoftware stack which ca",
+    "This tutorial builds on the concepts covered in the\nConverter Connectivity Tutorial.\n\nIt also serves as a preview to the Precision ADC Tutorial that starts to\ndeal with analyzing time series data.\n",
+    "> **Note**\n>\n> This is a work in progress.\n\n\nThe previous sections ran the curve tracer two ways on the MAX32666FTHR: as a\n**tinyiiod server** driven by a script on the PC, and as a **standalone no-OS\napplication** that does all of the work on the board. In this section we do\nboth again, this time o",
+    "In addition to the ADALM-LSMSPG board, you will need:\n\n- **MAX32666FTHR** Feather development board\n- **MAX32625PICO** DAPLink debug adapter (supplied with the MAX32666FTHR)\n- Two Micro USB cables: one for the MAX32666FTHR, one for the MAX32625PICO\n",
+    "For both variants:\n\n- A Zephyr development environment: Python 3, `west` and the Zephyr SDK.\n  Follow the\n  Zephyr Getting Started Guide\n  up to (but not including) the step that downloads the Zephyr source; the\n  workspace is created in Step 1 below.\n- A serial terminal, such as **PuTTY** or the se",
+    "**Variant A** runs everything on the FTHR. The PC only displays the shell:\n\n```default\n\u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510  DAPLink serial  \u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510\n\u2502  PC (PuTTY)    \u2502 \u25c4\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u25ba \u2502      MAX32666FTHR         \u2502\n\u2502                \u2502    115200 8N1    \u2502        (Zephyr)           \u2502\n\u2502  types       ",
+    "The libiio repository includes a `west` manifest that pulls a Zephyr tree\ntogether with the libiio Zephyr module, which provides the IIO server used in\nVariant B. Create a workspace from it:\n\n```bash\nmkdir lsmspg-zephyr\ncd lsmspg-zephyr\nwest init -m https://github.com/analogdevicesinc/libiio --mr ma",
+    "1. Mount the MAX32666FTHR onto the ADALM-LSMSPG board using the Feather\n  headers **P1** (16-pin) and **P28** (12-pin), with the Feather\u2019s\n  components facing downward.\n2. Connect the MAX32625PICO to the FTHR\u2019s 10-pin SWD header.\n3. Connect both the MAX32625PICO and the MAX32666FTHR to the PC with t",
+    "The curve tracer is a Zephyr sample in\n`zephyr/samples/shields/adi_lsmspg/curve_tracer`. The sample selects the\n`adi_lsmspg` shield in its `CMakeLists.txt`, so you only pass the board:\n\n```bash\nwest build -p always -b max32666fthr/max32666/cpu0 zephyr/samples/shields/adi_lsmspg/curve_tracer\n```\n\n\nTo",
+    "Build the IIO server sample from the libiio module. The `iiod-cdc-acm`\nsnippet runs the server on the FTHR\u2019s USB port, and the second shield,\n`iio_adi_lsmspg`, maps the shield\u2019s channels to IIO devices:\n\n```bash\nwest build -p always -b max32666fthr/max32666/cpu0 libiio/zephyr/samples/iiod -S iiod-cd",
+    "**Variant A (Step 3a):**\n\nOpen the DAPLink serial port in your terminal at **115200 8N1**, with no\nflow control, and press the **reset** button on the FTHR. Nothing runs at\nboot; the application prints a banner and waits at the Zephyr shell prompt.\nType `curvetrace` to run one sweep:\n\n```none\n*** Bo",
+    "||**no-OS (MAX32666FTHR)**|**Zephyr (MAX32666FTHR)**|\n|IIO server|tinyiiod firmware from the no-OS release|`libiio/zephyr/samples/iiod`, built for the `adi_lsmspg` shield|\n|Standalone curve tracer|`curvetrace_example` from the no-OS release|`samples/shields/adi_lsmspg/curve_tracer`|\n|How the hardwar",
+    "> **Note**\n>\n> This is a work in progress.\n\n\nLorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor\nincididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis\nnostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.\nDuis aute irure dolor i",
+    "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor\nincididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis\nnostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.\n",
+    "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor\nincididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis\nnostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.\nDuis aute irure dolor in reprehenderit in voluptate velit esse cillu",
+    "> **Note**\n>\n> This is a work in progress.\n\n\nWhile the ultimate goal of the curve tracer is to have a local display, that\u2019s\nanother layer of both hardware and software development that we can defer a bit\nlonger with a little bit of creative thinking. Since there is a serial port\navailable, we can te",
+    "> **Note**\n>\n> This is a work in progress.\n\n\nWhile the previous exercises used Python and pyadi-iio to communicate with\nthe AD5592r, the IIO framework is language-agnostic. Any language that can\ncall into the libiio C library (or use its command-line tools) can control the\nhardware. In this section,",
+    "In addition to the ADALM-LSMSPG board, you will need:\n\n- **MAX32666FTHR** Feather development board\n- Micro USB cable for the MAX32666FTHR\n",
+    "- **MATLAB** installed on your PC (base MATLAB is sufficient, no additional\n  toolboxes required)\n- **ADI Precision Toolbox** for MATLAB \u2014 clone or download from\n  GitHub and add\n  to the MATLAB path\n- **libiio** installed on your PC (provides the `iio_info` and `iio_attr`\n  command-line tools, and ",
+    "The architecture differs from the Raspberry Pi setup. Instead of running\nPython directly on the Linux host that is physically connected to the\nAD5592r, we now have a two-part system:\n\n```default\n\u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510   USB Serial    \u250c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2510\n\u2502  PC (MATLAB)   \u2502 \u25c4\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u25ba  \u2502   MAX3266",
+    "Make sure the MAX32625PICO DAPLink and the MAX32666FTHR are flashed with the\ncorrect firmware for the ADALM-LSMSPG tinyiiod example \u2014 see the\nADALM-LSMSPG documentation\nfor step-by-step instructions.\n",
+    "1. Mount the MAX32666FTHR onto the ADALM-LSMSPG board using the Feather\n  headers **P1** (16-pin) and **P28** (12-pin), with the Feather\u2019s\n  components facing downward.\n2. Connect the USB cable to the MAX32666FTHR.\n3. The **heartbeat LED** (DS1) on the ADALM-LSMSPG should begin blinking\n  with a dou",
+    "First, identify the COM port assigned to the MAX32666FTHR. On Windows, open\n**Device Manager** and look under **Ports (COM & LPT)** for the USB serial\ndevice.\n\nThen verify the IIO context from a terminal:\n\n```bash\niio_info -u serial:COM11,115200,8n1n\n```\n\n\nReplace `COM11` with your actual COM port. ",
+    "The recommended approach uses the\nADI Precision Toolbox,\nwhich calls libiio directly from MATLAB in-process. This is significantly\nfaster than spawning subprocesses and mirrors how pyadi-iio works in Python.\n\nThe Precision Toolbox provides the `adi.AD5592r.Rx` class, which inherits\nattribute read/wr",
+    "As an alternative to the Precision Toolbox, you can use the `iio_attr`\ncommand-line tool (provided by libiio) directly from MATLAB via the\n`system()` function. This approach is useful for quick debugging and\nlearning how IIO attributes work at the lowest level, but is significantly\nslower because ea",
+    "**Using the Precision Toolbox (Step 4a):**\n\nIn MATLAB, ensure the PrecisionToolbox is on your path, update the URI in\nthe script to match your COM port, and run:\n\n```matlab\nad5592r_curve_tracer\n```\n\n\n**Using the command-line version (Step 4b):**\n\n```matlab\nad5592r_curve_tracer_cli('serial:COM11,1152",
+    "Both platforms produce the same curve tracer results, but the underlying\narchitecture is different:\n||**Raspberry Pi (Linux)**|**MAX32666FTHR (Bare Metal)**|\n|OS|ADI Kuiper Linux|No-OS (tinyiiod firmware)|\n|IIO Framework|Linux kernel IIO drivers|no-OS IIO + tinyiiod|\n|Connection to AD5592r|SPI via d"
+  ],
+  "url": [
+    "learning#system-design",
+    "learning/tools_for_ls/ros2_integration",
+    "learning/tools_for_ls/ros2_integration#hardware-prerequisites",
+    "learning/tools_for_ls/ros2_integration#software-prerequisites",
+    "learning/tools_for_ls/ros2_integration#architecture-overview",
+    "learning/tools_for_ls/ros2_integration#step-1-verify-the-hardware",
+    "learning/tools_for_ls/ros2_integration#step-2-build-the-docker-image",
+    "learning/tools_for_ls/ros2_integration#step-3-run-the-demo",
+    "learning/tools_for_ls/ros2_integration#step-4-inspect-the-ros2-system",
+    "learning/tools_for_ls/ros2_integration#step-5-cleanup",
+    "learning/tools_for_ls/ros2_integration#how-the-code-works",
+    "learning/tools_for_ls/ros2_integration#sweep-generator-position-command-generation",
+    "learning/tools_for_ls/ros2_integration#servo-commander-dac-output-control",
+    "learning/tools_for_ls/ros2_integration#servo-feedback-adc-input-reading",
+    "learning/tools_for_ls/ros2_integration#iio-service-interface",
+    "learning/tools_for_ls/ros2_integration#comparison-ros2-vs-python-matlab",
+    "learning/tools_for_ls/tinyiiod_example",
+    "",
+    "#apps-solutions",
+    "#firmware-software",
+    "#learning",
+    "learning/tools_for_ls",
+    "learning/tools_for_ls#introduction",
+    "learning/tools_for_ls#what-does-enabled-by-adi-datax-mean",
+    "learning/tools_for_ls#developing-a-product-with-adi-datax",
+    "learning/tools_for_ls#materials",
+    "learning/tools_for_ls#slide-deck-and-video",
+    "learning/tools_for_ls#preparation-a-few-resources-for-learning-python",
+    "learning/tools_for_ls#software-stack-background-and-to-deliver-you-from-the-preliminary-terrors",
+    "learning/tools_for_ls#introducing-the-exciting-new-products-to-which-we-ll-apply-our-skills",
+    "learning/tools_for_ls#component-selection-based-on-software-support-vs-pure-analog-performance",
+    "learning/tools_for_ls#hands-on-working-through-a-simple-but-complete-case-study",
+    "learning/tools_for_ls#hardware-setup",
+    "learning/tools_for_ls#booting-the-system",
+    "learning/tools_for_ls#configuring-the-system-and-rebooting",
+    "learning/tools_for_ls#command-line-tools-hello-ad5592r",
+    "learning/tools_for_ls#iio-oscilloscope",
+    "learning/tools_for_ls#scopy",
+    "learning/tools_for_ls#device-trees-telling-linux-what-s-connected",
+    "learning/tools_for_ls#pyadi-iio-and-examples",
+    "learning/tools_for_ls#next-steps-developing-on-a-remote-host",
+    "learning/tools_for_ls#language-support-c-c",
+    "learning/tools_for_ls#language-support-matlab",
+    "learning/tools_for_ls#iio-as-a-tool-for-migrating-to-an-embedded-implementation",
+    "learning/tools_for_ls#porting-to-a-fully-embedded-system",
+    "learning/tools_for_ls#rtos-support-zephyr",
+    "learning/tools_for_ls#ecosystem-framework-support-ros2-integration",
+    "learning/tools_for_ls#next-steps-no-os-development-on-linux-you-bet",
+    "learning/tools_for_ls#additional-references",
+    "learning/tools_for_ls/zephyr_example",
+    "learning/tools_for_ls/zephyr_example#hardware-prerequisites",
+    "learning/tools_for_ls/zephyr_example#software-prerequisites",
+    "learning/tools_for_ls/zephyr_example#architecture-overview",
+    "learning/tools_for_ls/zephyr_example#step-1-create-the-zephyr-workspace",
+    "learning/tools_for_ls/zephyr_example#step-2-connect-the-hardware",
+    "learning/tools_for_ls/zephyr_example#step-3a-curve-tracer-on-the-fthr-variant-a",
+    "learning/tools_for_ls/zephyr_example#step-3b-curve-tracer-from-python-variant-b",
+    "learning/tools_for_ls/zephyr_example#step-4-run-the-curve-tracer",
+    "learning/tools_for_ls/zephyr_example#comparison-no-os-vs-zephyr",
+    "learning/tools_for_ls/native_c_example",
+    "learning/tools_for_ls/native_c_example#prerequisites",
+    "learning/tools_for_ls/native_c_example#overview",
+    "learning/tools_for_ls/standalone_no-os_example",
+    "learning/tools_for_ls/matlab_example",
+    "learning/tools_for_ls/matlab_example#hardware-prerequisites",
+    "learning/tools_for_ls/matlab_example#software-prerequisites",
+    "learning/tools_for_ls/matlab_example#architecture-overview",
+    "learning/tools_for_ls/matlab_example#step-1-flash-the-max32666fthr",
+    "learning/tools_for_ls/matlab_example#step-2-connect-the-hardware",
+    "learning/tools_for_ls/matlab_example#step-3-verify-the-connection",
+    "learning/tools_for_ls/matlab_example#step-4a-curve-tracer-with-adi-precision-toolbox-recommended",
+    "learning/tools_for_ls/matlab_example#step-4b-curve-tracer-with-command-line-tools-alternative",
+    "learning/tools_for_ls/matlab_example#step-5-run-the-curve-tracer",
+    "learning/tools_for_ls/matlab_example#comparison-raspberry-pi-vs-max32666fthr"
+  ],
+  "hierarchy": [
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "System Design"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "ADI DataX\u2122 Tools for Low Speed Mixed Signal System Design",
+      "ROS2 Integration with IIO Devices"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "ADI DataX\u2122 Tools for Low Speed Mixed Signal System Design",
+      "ROS2 Integration with IIO Devices",
+      "Hardware Prerequisites"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "ADI DataX\u2122 Tools for Low Speed Mixed Signal System Design",
+      "ROS2 Integration with IIO Devices",
+      "Software Prerequisites"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "ADI DataX\u2122 Tools for Low Speed Mixed Signal System Design",
+      "ROS2 Integration with IIO Devices",
+      "Architecture Overview"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "ADI DataX\u2122 Tools for Low Speed Mixed Signal System Design",
+      "ROS2 Integration with IIO Devices",
+      "Step 1: Verify the Hardware"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "ADI DataX\u2122 Tools for Low Speed Mixed Signal System Design",
+      "ROS2 Integration with IIO Devices",
+      "Step 2: Build the Docker Image"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "ADI DataX\u2122 Tools for Low Speed Mixed Signal System Design",
+      "ROS2 Integration with IIO Devices",
+      "Step 3: Run the Demo"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "ADI DataX\u2122 Tools for Low Speed Mixed Signal System Design",
+      "ROS2 Integration with IIO Devices",
+      "Step 4: Inspect the ROS2 System"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "ADI DataX\u2122 Tools for Low Speed Mixed Signal System Design",
+      "ROS2 Integration with IIO Devices",
+      "Step 5: Cleanup"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "ADI DataX\u2122 Tools for Low Speed Mixed Signal System Design",
+      "ROS2 Integration with IIO Devices",
+      "How the Code Works"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "ADI DataX\u2122 Tools for Low Speed Mixed Signal System Design",
+      "ROS2 Integration with IIO Devices",
+      "How the Code Works",
+      "sweep_generator \u2014 Position Command Generation"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "ADI DataX\u2122 Tools for Low Speed Mixed Signal System Design",
+      "ROS2 Integration with IIO Devices",
+      "How the Code Works",
+      "servo_commander \u2014 DAC Output Control"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "ADI DataX\u2122 Tools for Low Speed Mixed Signal System Design",
+      "ROS2 Integration with IIO Devices",
+      "How the Code Works",
+      "servo_feedback \u2014 ADC Input Reading"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "ADI DataX\u2122 Tools for Low Speed Mixed Signal System Design",
+      "ROS2 Integration with IIO Devices",
+      "How the Code Works",
+      "IIO Service Interface"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "ADI DataX\u2122 Tools for Low Speed Mixed Signal System Design",
+      "ROS2 Integration with IIO Devices",
+      "Comparison: ROS2 vs. Python/MATLAB"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "ADI DataX\u2122 Tools for Low Speed Mixed Signal System Design",
+      "IIO as a Tool for Migrating to an Embedded Implementation"
+    ],
+    [
+      "System Level Documentation"
+    ],
+    [
+      "System Level Documentation",
+      "Apps & Solutions"
+    ],
+    [
+      "System Level Documentation",
+      "Firmware & Software"
+    ],
+    [
+      "System Level Documentation",
+      "Learning"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "ADI DataX\u2122 Tools for Low Speed Mixed Signal System Design"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "ADI DataX\u2122 Tools for Low Speed Mixed Signal System Design",
+      "Introduction"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "ADI DataX\u2122 Tools for Low Speed Mixed Signal System Design",
+      "What does \u201cEnabled by ADI DataX\u201d mean?"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "ADI DataX\u2122 Tools for Low Speed Mixed Signal System Design",
+      "Developing a Product with ADI DataX"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "ADI DataX\u2122 Tools for Low Speed Mixed Signal System Design",
+      "Materials"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "ADI DataX\u2122 Tools for Low Speed Mixed Signal System Design",
+      "Slide Deck and Video"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "ADI DataX\u2122 Tools for Low Speed Mixed Signal System Design",
+      "Preparation - a few resources for learning Python"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "ADI DataX\u2122 Tools for Low Speed Mixed Signal System Design",
+      "Software Stack Background, and, To Deliver You from the Preliminary Terrors"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "ADI DataX\u2122 Tools for Low Speed Mixed Signal System Design",
+      "Introducing the exciting new products to which we\u2019ll apply our skills"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "ADI DataX\u2122 Tools for Low Speed Mixed Signal System Design",
+      "Component selection based on software support (vs. pure analog performance)"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "ADI DataX\u2122 Tools for Low Speed Mixed Signal System Design",
+      "Hands-On! Working through a simple, but complete case study"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "ADI DataX\u2122 Tools for Low Speed Mixed Signal System Design",
+      "Hardware Setup"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "ADI DataX\u2122 Tools for Low Speed Mixed Signal System Design",
+      "Booting the system"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "ADI DataX\u2122 Tools for Low Speed Mixed Signal System Design",
+      "Configuring the System (and rebooting!)"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "ADI DataX\u2122 Tools for Low Speed Mixed Signal System Design",
+      "Command Line Tools (Hello, AD5592r!)"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "ADI DataX\u2122 Tools for Low Speed Mixed Signal System Design",
+      "IIO Oscilloscope"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "ADI DataX\u2122 Tools for Low Speed Mixed Signal System Design",
+      "Scopy"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "ADI DataX\u2122 Tools for Low Speed Mixed Signal System Design",
+      "Device Trees: Telling Linux what\u2019s connected"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "ADI DataX\u2122 Tools for Low Speed Mixed Signal System Design",
+      "Pyadi-iio And examples"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "ADI DataX\u2122 Tools for Low Speed Mixed Signal System Design",
+      "Next Steps: Developing on a remote host"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "ADI DataX\u2122 Tools for Low Speed Mixed Signal System Design",
+      "Language Support: C, C++"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "ADI DataX\u2122 Tools for Low Speed Mixed Signal System Design",
+      "Language Support: MATLAB"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "ADI DataX\u2122 Tools for Low Speed Mixed Signal System Design",
+      "IIO as a Tool for Migrating to an Embedded Implementation"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "ADI DataX\u2122 Tools for Low Speed Mixed Signal System Design",
+      "Porting to a Fully Embedded System"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "ADI DataX\u2122 Tools for Low Speed Mixed Signal System Design",
+      "RTOS Support: Zephyr"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "ADI DataX\u2122 Tools for Low Speed Mixed Signal System Design",
+      "Ecosystem / Framework Support: ROS2 Integration"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "ADI DataX\u2122 Tools for Low Speed Mixed Signal System Design",
+      "Next Steps: No-OS development on Linux? You bet!"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "ADI DataX\u2122 Tools for Low Speed Mixed Signal System Design",
+      "Additional References"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "ADI DataX\u2122 Tools for Low Speed Mixed Signal System Design",
+      "RTOS Support: Zephyr"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "ADI DataX\u2122 Tools for Low Speed Mixed Signal System Design",
+      "RTOS Support: Zephyr",
+      "Hardware Prerequisites"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "ADI DataX\u2122 Tools for Low Speed Mixed Signal System Design",
+      "RTOS Support: Zephyr",
+      "Software Prerequisites"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "ADI DataX\u2122 Tools for Low Speed Mixed Signal System Design",
+      "RTOS Support: Zephyr",
+      "Architecture Overview"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "ADI DataX\u2122 Tools for Low Speed Mixed Signal System Design",
+      "RTOS Support: Zephyr",
+      "Step 1: Create the Zephyr Workspace"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "ADI DataX\u2122 Tools for Low Speed Mixed Signal System Design",
+      "RTOS Support: Zephyr",
+      "Step 2: Connect the Hardware"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "ADI DataX\u2122 Tools for Low Speed Mixed Signal System Design",
+      "RTOS Support: Zephyr",
+      "Step 3a: Curve Tracer on the FTHR (Variant A)"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "ADI DataX\u2122 Tools for Low Speed Mixed Signal System Design",
+      "RTOS Support: Zephyr",
+      "Step 3b: Curve Tracer from Python (Variant B)"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "ADI DataX\u2122 Tools for Low Speed Mixed Signal System Design",
+      "RTOS Support: Zephyr",
+      "Step 4: Run the Curve Tracer"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "ADI DataX\u2122 Tools for Low Speed Mixed Signal System Design",
+      "RTOS Support: Zephyr",
+      "Comparison: no-OS vs. Zephyr"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "ADI DataX\u2122 Tools for Low Speed Mixed Signal System Design",
+      "Language Support: C, C++"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "ADI DataX\u2122 Tools for Low Speed Mixed Signal System Design",
+      "Language Support: C, C++",
+      "Prerequisites"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "ADI DataX\u2122 Tools for Low Speed Mixed Signal System Design",
+      "Language Support: C, C++",
+      "Overview"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "ADI DataX\u2122 Tools for Low Speed Mixed Signal System Design",
+      "Porting to a Fully Embedded System"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "ADI DataX\u2122 Tools for Low Speed Mixed Signal System Design",
+      "Language Support: MATLAB"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "ADI DataX\u2122 Tools for Low Speed Mixed Signal System Design",
+      "Language Support: MATLAB",
+      "Hardware Prerequisites"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "ADI DataX\u2122 Tools for Low Speed Mixed Signal System Design",
+      "Language Support: MATLAB",
+      "Software Prerequisites"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "ADI DataX\u2122 Tools for Low Speed Mixed Signal System Design",
+      "Language Support: MATLAB",
+      "Architecture Overview"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "ADI DataX\u2122 Tools for Low Speed Mixed Signal System Design",
+      "Language Support: MATLAB",
+      "Step 1: Flash the MAX32666FTHR"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "ADI DataX\u2122 Tools for Low Speed Mixed Signal System Design",
+      "Language Support: MATLAB",
+      "Step 2: Connect the Hardware"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "ADI DataX\u2122 Tools for Low Speed Mixed Signal System Design",
+      "Language Support: MATLAB",
+      "Step 3: Verify the Connection"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "ADI DataX\u2122 Tools for Low Speed Mixed Signal System Design",
+      "Language Support: MATLAB",
+      "Step 4a: Curve Tracer with ADI Precision Toolbox (Recommended)"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "ADI DataX\u2122 Tools for Low Speed Mixed Signal System Design",
+      "Language Support: MATLAB",
+      "Step 4b: Curve Tracer with Command-Line Tools (Alternative)"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "ADI DataX\u2122 Tools for Low Speed Mixed Signal System Design",
+      "Language Support: MATLAB",
+      "Step 5: Run the Curve Tracer"
+    ],
+    [
+      "Learning! Tutorials, Workshops, Etc",
+      "ADI DataX\u2122 Tools for Low Speed Mixed Signal System Design",
+      "Language Support: MATLAB",
+      "Comparison: Raspberry Pi vs. MAX32666FTHR"
+    ]
+  ]
+}
