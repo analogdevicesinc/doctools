@@ -18,6 +18,7 @@ jobs:
     permissions:
       contents: read
     with:
+      new_tag: ${{ needs.build-package.outputs.new_tag }}
       tag: ${{ needs.build-package.outputs.tag }}
   tests:
     uses: ./.github/workflows/tests.yml

@@ -199,11 +199,27 @@ jobs:
         api-key: ${{ secrets.CLOUDSMITH_API_KEY }}
         service-slug: ${{ secrets.CLOUDSMITH_SERVICE_SLUG }}
 
-  deploy-gh-pages:
-    runs-on: ubuntu-latest
-    if: ${{ github.ref == 'refs/heads/main' || github.event_name == 'pull_request' }}
+  upload-pages-artfact:
+    runs-on: ${{ vars.RUNNER != '' && fromJSON(vars.RUNNER) || 'ubuntu-slim' }}
     permissions:
       contents: write
+    steps:
+    - uses: actions/download-artifact@v8
+      with:
+        name: html
+        path: html
+
+    - uses: analogdevicesinc/shared-actions/gh-upload-pages-artifact@pages
+      with:
+        tag: ${{ inputs.tag }}
+        path: html
+
+  deploy-gh-pages:
+    runs-on: ${{ vars.RUNNER != '' && fromJSON(vars.RUNNER) || 'ubuntu-slim' }}
+    if: ${{ github.ref == 'refs/heads/main' || github.event_name == 'pull_request' }}
+    needs: upload-pages-artfact
+    permissions:
+      contents: read
       id-token: write
       pages: write
     environment:
@@ -211,22 +227,6 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
 
     steps:
-    - uses: analogdevicesinc/doctools/blank@action
-
-    - uses: actions/download-artifact@v8
-      with:
-        name: html
-        path: html
-
-    - uses: analogdevicesinc/doctools/gh-upload-pages-artifact@action
-      with:
-        new_tag: ${{ inputs.new_tag }}
-        tag: ${{ inputs.tag }}
-        path: html
-
-    # https://github.com/actions/deploy-pages/issues/451
-    - run: sleep 10
-
     - uses: actions/deploy-pages@v5
       id: deployment
 

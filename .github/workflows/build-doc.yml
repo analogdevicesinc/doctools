@@ -1,16 +1,18 @@
 on:
   workflow_call:
     inputs:
+      new_tag:
+        required: true
+        type: string
       tag:
         required: true
         type: string
 
-permissions:
-  contents: read
-
 jobs:
   build-doc-latest:
     runs-on: ${{ vars.RUNNER != '' && fromJSON(vars.RUNNER) || 'ubuntu-latest' }}
+    permissions:
+      contents: read
 
     steps:
     - uses: analogdevicesinc/doctools/checkout@action
@@ -53,6 +55,8 @@ jobs:
 
   build-doc-min:
     runs-on: ${{ vars.RUNNER != '' && fromJSON(vars.RUNNER) || 'ubuntu-24.04' }}
+    permissions:
+      contents: read
 
     steps:
     - uses: analogdevicesinc/doctools/checkout@action
