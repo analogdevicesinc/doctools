@@ -7,9 +7,6 @@ on:
       asset_path:
         required: true
         type: string
-      new_tag:
-        required: true
-        type: string
       tag:
         required: true
         type: string
@@ -55,7 +52,7 @@ jobs:
         )
 
     - name: Get latest vars
-      if: ${{ inputs.new_tag == 'true' }}
+      if: ${{ inputs.tag != '' }}
       run: |
         source ./github-api.sh
         release_id=$(
@@ -74,7 +71,7 @@ jobs:
         )
 
     - name: GitHub create tag release and upload asset
-      if: ${{ inputs.new_tag == 'true' }}
+      if: ${{ inputs.tag != '' }}
       run: |
         source ./github-api.sh
         gh-create-tag ${{ secrets.GITHUB_TOKEN }} \
@@ -120,7 +117,7 @@ jobs:
                         ${{ inputs.asset_path }}
 
     - name: GitHub update latest target commitish
-      if: ${{ inputs.new_tag == 'true' }}
+      if: ${{ inputs.tag != '' }}
       run: |
         [[ "${{ runner.debug }}" == "1" ]] && set -x
         source ./github-api.sh
@@ -130,7 +127,7 @@ jobs:
                             $latest_id
 
     - name: GitHub Upload latest asset
-      if: ${{ inputs.new_tag == 'true' }}
+      if: ${{ inputs.tag != '' }}
       run: |
         source ./github-api.sh
         if [[ ! "$latest_asset_id" == "" ]]; then
@@ -151,7 +148,7 @@ jobs:
     runs-on: ${{ vars.RUNNER != '' && fromJSON(vars.RUNNER) || 'ubuntu-slim' }}
     permissions:
       contents: read
-    if: ${{ github.ref == 'refs/heads/main' && inputs.new_tag == 'true'}}
+    if: ${{ github.ref == 'refs/heads/main' && inputs.tag != '' }}
 
     steps:
     - name: Ensure clean dist
@@ -179,7 +176,7 @@ jobs:
     permissions:
       contents: read
       id-token: write
-    if: ${{ github.ref == 'refs/heads/main' && inputs.new_tag == 'true'}}
+    if: ${{ github.ref == 'refs/heads/main' && inputs.tag != '' }}
 
     steps:
     - name: Ensure clean dist
