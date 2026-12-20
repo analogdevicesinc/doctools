@@ -7,9 +7,6 @@ on:
       asset_path:
         required: true
         type: string
-      new_tag:
-        required: true
-        type: string
       tag:
         required: true
         type: string
@@ -55,7 +52,7 @@ jobs:
         )
 
     - name: Get latest vars
-      if: ${{ inputs.new_tag == 'true' }}
+      if: ${{ inputs.tag != '' }}
       run: |
         source ./github-api.sh
         release_id=$(
@@ -74,7 +71,7 @@ jobs:
         )
 
     - name: GitHub create tag release and upload asset
-      if: ${{ inputs.new_tag == 'true' }}
+      if: ${{ inputs.tag != '' }}
       run: |
         source ./github-api.sh
         gh-create-tag ${{ secrets.GITHUB_TOKEN }} \
@@ -120,7 +117,7 @@ jobs:
                         ${{ inputs.asset_path }}
 
     - name: GitHub update latest target commitish
-      if: ${{ inputs.new_tag == 'true' }}
+      if: ${{ inputs.tag != '' }}
       run: |
         [[ "${{ runner.debug }}" == "1" ]] && set -x
         source ./github-api.sh
@@ -130,7 +127,7 @@ jobs:
                             $latest_id
 
     - name: GitHub Upload latest asset
-      if: ${{ inputs.new_tag == 'true' }}
+      if: ${{ inputs.tag != '' }}
       run: |
         source ./github-api.sh
         if [[ ! "$latest_asset_id" == "" ]]; then
@@ -151,7 +148,7 @@ jobs:
     runs-on: ${{ vars.RUNNER != '' && fromJSON(vars.RUNNER) || 'ubuntu-slim' }}
     permissions:
       contents: read
-    if: ${{ github.ref == 'refs/heads/main' && inputs.new_tag == 'true'}}
+    if: ${{ github.ref == 'refs/heads/main' && inputs.tag != '' }}
 
     steps:
     - name: Ensure clean dist
@@ -179,7 +176,7 @@ jobs:
     permissions:
       contents: read
       id-token: write
-    if: ${{ github.ref == 'refs/heads/main' && inputs.new_tag == 'true'}}
+    if: ${{ github.ref == 'refs/heads/main' && inputs.tag != '' }}
 
     steps:
     - name: Ensure clean dist
@@ -199,11 +196,27 @@ jobs:
         api-key: ${{ secrets.CLOUDSMITH_API_KEY }}
         service-slug: ${{ secrets.CLOUDSMITH_SERVICE_SLUG }}
 
-  deploy-gh-pages:
-    runs-on: ubuntu-latest
-    if: ${{ github.ref == 'refs/heads/main' || github.event_name == 'pull_request' }}
+  upload-pages-artfact:
+    runs-on: ${{ vars.RUNNER != '' && fromJSON(vars.RUNNER) || 'ubuntu-slim' }}
     permissions:
       contents: write
+    steps:
+    - uses: actions/download-artifact@v8
+      with:
+        name: html
+        path: html
+
+    - uses: analogdevicesinc/shared-actions/gh-upload-pages-artifact@pages
+      with:
+        tag: ${{ inputs.tag }}
+        path: html
+
+  deploy-gh-pages:
+    runs-on: ${{ vars.RUNNER != '' && fromJSON(vars.RUNNER) || 'ubuntu-slim' }}
+    if: ${{ github.ref == 'refs/heads/main' || github.event_name == 'pull_request' }}
+    needs: upload-pages-artfact
+    permissions:
+      contents: read
       id-token: write
       pages: write
     environment:
@@ -211,22 +224,6 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
 
     steps:
-    - uses: analogdevicesinc/doctools/blank@action
-
-    - uses: actions/download-artifact@v8
-      with:
-        name: html
-        path: html
-
-    - uses: analogdevicesinc/doctools/gh-upload-pages-artifact@action
-      with:
-        new_tag: ${{ inputs.new_tag }}
-        tag: ${{ inputs.tag }}
-        path: html
-
-    # https://github.com/actions/deploy-pages/issues/451
-    - run: sleep 10
-
     - uses: actions/deploy-pages@v5
       id: deployment
 

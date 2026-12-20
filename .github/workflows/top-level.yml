@@ -42,5 +42,4 @@ jobs:
     with:
       asset_alias_name: ${{ needs.build-package.outputs.asset_alias_name }}
       asset_path: ${{ needs.build-package.outputs.asset_path }}
-      new_tag: ${{ needs.build-package.outputs.new_tag }}
       tag: ${{ needs.build-package.outputs.tag }}

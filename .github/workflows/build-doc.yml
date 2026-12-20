@@ -5,12 +5,11 @@ on:
         required: true
         type: string
 
-permissions:
-  contents: read
-
 jobs:
   build-doc-latest:
     runs-on: ${{ vars.RUNNER != '' && fromJSON(vars.RUNNER) || 'ubuntu-latest' }}
+    permissions:
+      contents: read
 
     steps:
     - uses: analogdevicesinc/doctools/checkout@action
@@ -35,7 +34,7 @@ jobs:
       working-directory: docs
       run: |
         source ../venv/3/build-doc-latest/bin/activate
-        ADOC_DOC_VERSION=${{ inputs.tag }} \
+        ADOC_DOC_VERSION=$(python3 -c 'import adi_doctools; print(adi_doctools.__version__)') \
           make dirhtml SPHINXOPTS='-W --keep-going'
         rm -rf _build/dirhtml/_sources
 
@@ -53,6 +52,8 @@ jobs:
 
   build-doc-min:
     runs-on: ${{ vars.RUNNER != '' && fromJSON(vars.RUNNER) || 'ubuntu-24.04' }}
+    permissions:
+      contents: read
 
     steps:
     - uses: analogdevicesinc/doctools/checkout@action
