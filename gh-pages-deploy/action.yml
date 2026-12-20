@@ -24,7 +24,7 @@ inputs:
 runs:
   using: composite
   steps:
-    - uses: analogdevicesinc/shared-actions/gh-pages-deploy@main
+    - uses: analogdevicesinc/shared-actions/gh-pages-deploy@db1f79eb7ec0da79cfa7e4f8674b8af9dd0e71aa
       with:
         gh-token: ${{ inputs.gh-token }}
         new_tag: ${{ inputs.new_tag }}
