@@ -127,6 +127,8 @@ def replace(old, new):
 TEXT_WIDTH_IN = 6.5
 # Image pixels per inch, as \sphinxpxdimen=.5bp in the Sphinx PDFs
 IMAGE_DPI = 144
+# Image formats XeTeX can't include, converted to PNG (first frame only)
+CONVERT_TO_PNG = ('.gif', '.webp')
 
 
 def fonts_tex():
@@ -173,6 +175,23 @@ def pixel_size(data):
                 h, w = struct.unpack('>HH', data[i + 5:i + 9])
                 return w, h
     return None
+
+
+def raster_to_png(source, output):
+    """Write the first frame of a GIF or WebP image to output as a PNG, with
+    ImageMagick or, if installed, Pillow. False if neither is available."""
+    magick = shutil.which('magick')
+    if magick:
+        subprocess.run([magick, f'{source}[0]', f'png:{output}'], check=True)
+        return True
+    try:
+        from PIL import Image
+    except ImportError:
+        return False
+    with Image.open(source) as im:
+        im.seek(0)
+        im.save(output, 'PNG')
+    return True
 
 
 def image_size(source):
@@ -307,9 +326,16 @@ class PageConverter:
     def _copy_image(self, source):
         suffix = source.suffix.lower()
         is_svg = suffix == '.svg'
-        asset = f'assets/image-{len(self.images) + 1}{".pdf" if is_svg else suffix}'
+        to_png = suffix in CONVERT_TO_PNG
+        extension = '.pdf' if is_svg else '.png' if to_png else suffix
+        asset = f'assets/image-{len(self.images) + 1}{extension}'
         output = self.output / asset
-        if not is_svg:
+        if to_png:
+            if not raster_to_png(source, output):
+                logger.warning('Install ImageMagick or Pillow to include %s images: %s',
+                               suffix[1:].upper(), source.name)
+                return None
+        elif not is_svg:
             shutil.copyfile(source, output)
         elif shutil.which('rsvg-convert'):
             subprocess.run(['rsvg-convert', '-f', 'pdf', '-o', str(output), str(source)], check=True)
