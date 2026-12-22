@@ -18,7 +18,7 @@ inputs:
 runs:
   using: composite
   steps:
-    - uses: analogdevicesinc/shared-actions/gh-upload-pages-artifact@db1f79eb7ec0da79cfa7e4f8674b8af9dd0e71aa
+    - uses: analogdevicesinc/shared-actions/gh-upload-pages-artifact@bb3483b187375aedf7fa0f79995e7e6f2333e62b
       with:
         path: ${{ inputs.path }}
         new_tag: ${{ inputs.new_tag }}
