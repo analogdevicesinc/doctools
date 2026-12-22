@@ -5,7 +5,7 @@ import pytest
 from lxml import html
 
 from adi_doctools.cli import entry_point
-from adi_doctools.cli.zensical_to_latex import combine_pages, read_config
+from adi_doctools.cli.zensical_to_latex import combine_pages, copyright_tex, cover_logo, read_config
 
 
 @pytest.fixture
@@ -45,6 +45,9 @@ site_name: Test manual
 site_description: Test subtitle
 site_dir: !ENV [ADOC_TEST_SITE, site]
 site_url: https://example.test/manual/
+copyright: Copyright &copy; 2026 Test <b>Corp</b>
+extra:
+  pdf_logo: figure 1.png
 markdown_extensions:
   - pymdownx.emoji:
       emoji_index: !!python/name:material.extensions.emoji.twemoji
@@ -116,4 +119,20 @@ def test_cli_writes_self_contained_latex(built_site, monkeypatch, tmp_path):
     assert image_lines and all(r'\hfil\penalty0\hfilneg{}' in line for line in image_lines)
     assert str(tmp_path) not in tex
     assert (out / '_cover.pdf').read_bytes().startswith(b'%PDF-')
+    assert r'\def\adi@copyright{Copyright © 2026 Test Corp}' in tex
+    assert r'\includegraphics[height=3cm,keepaspectratio]{assets/cover-logo.png}' in tex
+    assert (out / 'assets' / 'cover-logo.png').read_bytes() == b'image fixture'
     assert 'latexmk -xelatex' in (out / 'Makefile').read_text(encoding='utf-8')
+
+
+def test_copyright_is_plain_escaped_text():
+    tex = copyright_tex({'copyright': 'Copyright &copy; 2026 A&amp;B <a href="x">Inc.</a> 100%'})
+    assert r'\def\adi@copyright{Copyright © 2026 A\&B Inc. 100\%}' in tex
+    assert r'\def\adi@copyright{}' in copyright_tex({})
+
+
+def test_missing_cover_logo_is_skipped(tmp_path):
+    site = tmp_path / 'site'
+    site.mkdir()
+    assert cover_logo({'extra': {'pdf_logo': 'missing.svg'}}, site, tmp_path) == ''
+    assert cover_logo({}, site, tmp_path) == ''

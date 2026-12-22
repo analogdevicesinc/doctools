@@ -129,12 +129,15 @@
   \ifx\adi@pagestyle\adi@arabic\ of \zref@extractdefault{LastPage}{page}{\thepage}\fi}
 \newcommand{\adi@site}{%
   \adi@hdrfont\href{https://www.analog.com}{\color{adiblue}analog.com}}
+% Set from the site's copyright by zensical-to-latex
+\providecommand{\adi@copyright}{}
 \fancypagestyle{normal}{
   \fancyhf{}
   \fancyhead[RO]{\adi@hdrfont\nouppercase{\rightmark}}
   \fancyhead[LE]{\adi@hdrfont\nouppercase{\leftmark}}
   \fancyfoot[RO,LE]{\adi@pagecount}
   \fancyfoot[LO,RE]{\adi@site}
+  \fancyfoot[C]{\adi@hdrfont\adi@copyright}
   \renewcommand{\headrulewidth}{0.4pt}
   \renewcommand{\footrulewidth}{0pt}
   \renewcommand{\headrule}{\hbox to\headwidth{\color{adirule}\leaders\hrule height \headrulewidth\hfill}}
@@ -143,6 +146,7 @@
   \fancyhf{}
   \fancyfoot[RO,LE]{\adi@pagecount}
   \fancyfoot[LO,RE]{\adi@site}
+  \fancyfoot[C]{\adi@hdrfont\adi@copyright}
   \renewcommand{\headrulewidth}{0pt}
   \renewcommand{\footrulewidth}{0pt}
 }
