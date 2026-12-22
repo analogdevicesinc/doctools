@@ -1,4 +1,5 @@
 import shutil
+import sys
 from pathlib import Path
 
 import pytest
@@ -117,3 +118,41 @@ def test_cli_writes_self_contained_latex(built_site, monkeypatch, tmp_path):
     assert str(tmp_path) not in tex
     assert (out / '_cover.pdf').read_bytes().startswith(b'%PDF-')
     assert 'latexmk -xelatex' in (out / 'Makefile').read_text(encoding='utf-8')
+
+
+def gif_site(tmp_path, gif):
+    site = tmp_path / 'site'
+    site.mkdir()
+    (site / 'anim.gif').write_bytes(gif)
+    (site / 'index.html').write_text(
+        '<article><h1>Home</h1><img src="anim.gif"></article>', encoding='utf-8')
+    config = tmp_path / 'mkdocs.yml'
+    config.write_text('site_name: Test manual\nnav:\n  - Home: index.md\n', encoding='utf-8')
+    out = tmp_path / 'out'
+    out.mkdir()
+    return config, site, out
+
+
+def test_gif_is_converted_to_png(monkeypatch, tmp_path):
+    Image = pytest.importorskip('PIL.Image')
+    frames = [Image.new('RGB', (4, 2), color) for color in ('red', 'blue')]
+    gif = tmp_path / 'source.gif'
+    frames[0].save(gif, save_all=True, append_images=frames[1:])
+    monkeypatch.setattr(shutil, 'which', lambda name: None)
+    config, site, out = gif_site(tmp_path, gif.read_bytes())
+    combine_pages(read_config(config), site, out)
+    doc = html.parse(out / 'combined.html')
+    assert doc.xpath('//img/@src') == ['assets/image-1.png']
+    with Image.open(out / 'assets' / 'image-1.png') as png:
+        assert png.format == 'PNG'
+        assert png.convert('RGB').getpixel((0, 0)) == (255, 0, 0)
+
+
+def test_gif_without_converter_is_dropped(monkeypatch, tmp_path):
+    monkeypatch.setattr(shutil, 'which', lambda name: None)
+    monkeypatch.setitem(sys.modules, 'PIL', None)
+    config, site, out = gif_site(tmp_path, b'GIF89a\x04\x00\x02\x00')
+    combine_pages(read_config(config), site, out)
+    doc = html.parse(out / 'combined.html')
+    assert not doc.xpath('//img')
+    assert not list((out / 'assets').glob('*'))
