@@ -32,7 +32,6 @@ blacklist = [
     "ad976_976a",
 ]
 
-# Set to non-empty to only process those
 allowlist = [
 ]
 

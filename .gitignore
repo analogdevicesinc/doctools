@@ -3,3 +3,4 @@
 node_modules
 __pycache__
 *.jsonl
+media/en/technical-documentation/eval-board-schematic
