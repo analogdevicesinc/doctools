@@ -1,0 +1,381 @@
+<!-- lastmod 2016-03-17 -->
+<!-- image -->
+
+## FEATURES
+
+## Small and thin
+
+4 mm × 4 mm × 1.45 mm LFCSP package 3 m g resolution at 50 Hz Wide supply voltage range: 2.4 V to 6 V Low power: 350 µA at VS = 2.4 V (typ) Good zero g bias stability Good sensitivity accuracy X-axis and Y-axis aligned to within 0.1° (typ) BW adjustment with a single capacitor Single-supply operation 10,000 g shock survival Compatible with Sn/Pb and Pb-free solder processes
+
+## APPLICATIONS
+
+Vibration monitoring and compensation Abuse event detection Sports equipment
+
+## Small and Thin ±18 g Accelerometer
+
+ADXL321
+
+Rev. 0 Information  furnished  by  Analog  Devices  is  believed  to  be  accurate  and  reliable. However,  no  responsibility  is  assumed  by  Analog  Devices  for  its  use,  nor  for  any infringements of patents or other rights of third parties that may result from its use. Specifications subject to change without notice. No license is granted by implication or otherwise under any patent or patent rights of Analog Devices. Trademarks and registered trademarks are the property of their respective owners.
+
+## GENERAL DESCRIPTION
+
+The ADXL321 is a small and thin, low power, complete dualaxis accelerometer with signal conditioned voltage outputs, which is all on a single monolithic IC. The product measures acceleration with a full-scale range of ±18 g (typical). It can also measure both dynamic acceleration (vibration) and static acceleration (gravity).
+
+The ADXL321's typical noise floor is 320 µ g /√Hz, allowing signals below 3 m g to be resolved in tilt-sensing applications using narrow bandwidths (&lt;50 Hz).
+
+The user selects the bandwidth of the accelerometer using capacitors CX and CY at the XOUT and YOUT pins. Bandwidths of 0.5 Hz to 2.5 kHz may be selected to suit the application.
+
+The ADXL321 is available in a very thin 4 mm × 4 mm × 1.45 mm, 16-lead, plastic LFCSP.
+
+## FUNCTIONAL BLOCK DIAGRAM
+
+Figure 1.
+
+<!-- image -->
+
+## ADXL321
+
+## TABLE OF CONTENTS
+
+| Specifications..................................................................................... 3 |
+| - |
+| Absolute Maximum Ratings............................................................ 4 |
+| ESD Caution.................................................................................. 4 |
+| Pin Configuration and Function Descriptions............................. 5 |
+| Typical Performance Characteristics (V S = 3.0 V)....................... 7 |
+| Theory of Operation ...................................................................... 11 |
+| Performance................................................................................ 11 |
+| Applications..................................................................................... 12 |
+| Power Supply Decoupling ......................................................... 12 |
+
+## REVISION HISTORY
+
+12/04-Revision 0: Initial Version
+
+| Setting the Bandwidth Using C X and C Y ................................. | 12 |
+| - | - |
+| Self-Test ....................................................................................... | 12 |
+| Design Trade-Offs for Selecting Filter Characteristics: The Noise/BW Trade-Off.................................................................. | 12 |
+| Use with Operating Voltages Other than 3 V............................. | 13 |
+| Use as a Dual-Axis Tilt Sensor ................................................. | 13 |
+| Outline Dimensions....................................................................... | 14 |
+| Ordering Guide .......................................................................... | 14 |
+
+## SPECIFICATIONS 1
+
+TA = 25°C, VS = 3 V , CX = CY = 0.1 µF, Acceleration = 0 g , unless otherwise noted.
+
+## Table 1.
+
+| Parameter | Conditions | Min | Typ | Max | Unit |
+| - | - | - | - | - | - |
+| SENSOR INPUT | Each axis |  |  |  |  |
+| Measurement Range |  |  | ±18 |  | g |
+| Nonlinearity | %of full scale |  | ±0.2 |  | % |
+| Package Alignment Error |  |  | ±1 |  | Degrees |
+| Alignment Error | X sensor to Y sensor |  | ±0.1 |  | Degrees |
+| Cross Axis Sensitivity |  |  | ±2 | % |  |
+| SENSITIVITY (RATIOMETRIC) 2 | Each axis |  |  |  |  |
+| Sensitivity at X OUT , Y OUT | V S = 3 V | 51 | 57 | 63 | mV/ g |
+| Sensitivity Change due to Temperature | V S = 3 V |  | 0.01 |  | %/°C |
+| ZERO g BIAS LEVEL (RATIOMETRIC) | Each axis |  |  |  |  |
+| 0 g Voltage at X OUT , Y OUT | V S = 3 V | 1.4 | 1.5 | 1.6 | V |
+| 0 g Offset vs. Temperature |  |  | ±2 |  | m g /°C |
+| NOISE PERFORMANCE |  |  |  |  |  |
+| Noise Density | @25°C |  | 320 |  | µ g /√Hz rms |
+| FREQUENCY RESPONSE 4 |  |  |  |  |  |
+| C X , C Y Range 5 |  | 0.002 |  | 10 | µF |
+| R FILT Tolerance |  |  | 32 ± 15% |  | kΩ |
+| Sensor Resonant Frequency |  |  | 5.5 |  | kHz |
+| SELF-TEST T 6 |  |  |  |  |  |
+| Logic Input Low |  |  | 0.6 |  | V |
+| Logic Input High |  |  | 2.4 |  | V |
+| ST Input Resistance to Ground |  |  | 50 |  | kΩ |
+| Output Change at X OUT , Y OUT | Self-test 0 to 1 |  | 18 |  | mV |
+| OUTPUT AMPLIFIER |  |  |  |  |  |
+| Output Swing Low | No load |  | 0.3 |  | V |
+| Output Swing High | No load |  | 2.6 |  | V |
+| POWER SUPPLY |  |  |  |  |  |
+| Operating Voltage Range |  | 2.4 |  | 6 | V |
+| Quiescent Supply Current |  |  | 0.49 |  | mA |
+| Turn-On Time 7 |  |  | 20 |  | ms |
+| TEMPERATURE |  |  |  |  |  |
+| Operating Temperature Range |  | -20 |  | +70 | °C |
+
+## ABSOLUTE MAXIMUM RATINGS
+
+Table 2.
+
+| Parameter | Rating |
+| - | - |
+| Acceleration (Any Axis, Unpowered) | 10,000 g |
+| Acceleration (Any Axis, Powered) | 10,000 g |
+| V S | -0.3 V to +7.0 V |
+| All Other Pins | (COM - 0.3 V) to (V S + 0.3 V) |
+| Output Short-Circuit Duration (Any Pin to Common) | Indefinite |
+| Operating Temperature Range | -55°C to +125°C |
+| Storage Temperature | -65°C to +150°C |
+
+## ESD CAUTION
+
+ESD (electrostatic discharge) sensitive device. Electrostatic charges as high as 4000 V readily accumulate on the human body and test equipment and can discharge without detection. Although this product features proprietary ESD protection circuitry, permanent damage may occur on devices subjected to high energy electrostatic discharges. Therefore, proper ESD precautions are recommended to avoid performance degradation or loss of functionality.
+
+Stresses above those listed under Absolute Maximum Ratings may cause permanent damage to the device. This is a stress rating only; functional operation of the device at these or any other conditions above those indicated in the operational section of this specification is not implied. Exposure to absolute maximum rating conditions for extended periods may affect device reliability.
+
+<!-- image -->
+
+## PIN CONFIGURATION AND FUNCTION DESCRIPTIONS
+
+Figure 2. Pin Configuration
+
+<!-- image -->
+
+## Table 3. Pin Function Descriptions
+
+| Pin No. | Mnemonic | Description |
+| - | - | - |
+| 1, 4, 8, 9, 11, 13, 16 | NC | Do Not Connect |
+| 2 | ST | Self-Test |
+| 3, 5 to 7 | COM | Common |
+| 10 | Y OUT | Y Channel Output |
+| 12 | X OUT | X Channel Output |
+| 14, 15 | V S | 2.4 V to 6 V |
+
+<!-- image -->
+
+Figure 3. Recommended Soldering Profile
+
+| Profile Feature | Sn63/Pb37 | Pb-Free |
+| - | - | - |
+| Average Ramp Rate (T L to T ) P | 3°C/s max | 3°C/s max |
+| Preheat |  |  |
+| Minimum Temperature (T SMIN ) | 100°C | 150°C |
+| Minimum Temperature (T SMAX ) | 150°C | 200°C |
+| Time (T SMIN to T SMAX ), t S | 60 s - 120 s | 60 s - 150 s |
+| T SMAX to T L |  |  |
+| Ramp-Up Rate | 3°C/s | 3°C/s |
+| Time Maintained Above Liquidous (T L ) |  |  |
+| Liquidous Temperature (T L ) | 183°C | 217°C |
+| Time (t L ) | 60 s - 150 s | 60 s - 150 s |
+| Peak Temperature (T P ) | 240°C + 0°C/-5°C | 260°C + 0°C/-5°C |
+| Time within 5°C of Actual Peak Temperature (t P ) | 10 s - 30 s | 20 s - 40 s |
+| Ramp-Down Rate | 6°C/s max | 6°C/s max |
+| Time 25°C to Peak Temperature | 6 min max | 8 min max |
+
+## Table 4. Recommended Soldering Profile
+
+## TYPICAL PERFORMANCE CHARACTERISTICS (VS = 3.0 V)
+
+<!-- image -->
+
+Figure 4. X-Axis Zero g Bias at 25°C
+
+<!-- image -->
+
+Figure 5. X-Axis Zero g Bias Temperature Coefficient
+
+<!-- image -->
+
+Figure 6. X-Axis Sensitivity at 25°C
+
+Figure 7. Y-Axis Zero g Bias at 25°C
+
+<!-- image -->
+
+Figure 9. Y-Axis Sensitivity at 25°C
+
+<!-- image -->
+
+<!-- image -->
+
+## ADXL321
+
+<!-- image -->
+
+Figure 10. Zero g Bias vs. Temperature-Parts Soldered to PCB
+
+<!-- image -->
+
+<!-- image -->
+
+Figure 12. Z vs. X Cross-Axis Sensitivity
+
+Figure 13. Sensitivity vs. Temperature-Parts Soldered to PCB
+
+<!-- image -->
+
+Figure 15. Z vs. Y Cross-Axis Sensitivity
+
+<!-- image -->
+
+<!-- image -->
+
+<!-- image -->
+
+Figure 16. X-Axis Self-Test Response at 25°C
+
+Figure 17. Supply Current at 25°C
+
+<!-- image -->
+
+Figure 18. Y-Axis Self-Test Response at 25°C
+
+<!-- image -->
+
+## ADXL321
+
+Figure 19. Turn-On Time-C X, C  = 0.1 µF, Time Scale = 2 ms/DIV Y
+
+<!-- image -->
+
+## ADXL321
+
+05291-020
+
+Figure 20. Output Response vs. Orientation (Top View)
+
+<!-- image -->
+
+## THEORY OF OPERATION
+
+The ADXL321 is a complete acceleration measurement system on a single monolithic IC. The ADXL321 has a measurement range of ±18 g . It contains a polysilicon surface-micromachined sensor and signal conditioning circuitry to implement an openloop acceleration measurement architecture. The output signals are analog voltages that are proportional to acceleration. The accelerometer measures static acceleration forces, such as gravity, which allows it to be used as a tilt sensor.
+
+The sensor is a polysilicon surface-micromachined structure built on top of a silicon wafer. Polysilicon springs suspend the structure over the surface of the wafer and provide a resistance against acceleration forces. Deflection of the structure is measured using a differential capacitor that consists of independent fixed plates and plates attached to the moving mass. The fixed plates are driven by 180° out-of-phase square waves. Acceleration deflects the beam and unbalances the differential capacitor, resulting in an output square wave whose amplitude is proportional to acceleration. Phase-sensitive demodulation techniques are then used to rectify the signal and determine the direction of the acceleration.
+
+The demodulator's output is amplified and brought off-chip through a 32 kΩ resistor. The user then sets the signal bandwidth of the device by adding a capacitor. This filtering improves measurement resolution and helps prevent aliasing.
+
+## PERFORMANCE
+
+Rather than using additional temperature compensation circuitry, innovative design techniques have been used to ensure high performance is built-in. As a result, there is neither quantization error nor nonmonotonic behavior, and temperature hysteresis is very low (typically less than 10 m g over the -20°C to +70°C temperature range).
+
+Figure 10 shows the zero g output performance of eight parts (X- and Y-axis) over a -20°C to +70°C temperature range.
+
+Figure 13 demonstrates the typical sensitivity shift over temperature for supply voltages of 3 V . This is typically better than ±1% over the -20°C to +70°C temperature range.
+
+## APPLICATIONS
+
+## POWER SUPPLY DECOUPLING
+
+For most applications, a single 0.1 µF capacitor, CDC, adequately decouples the accelerometer from noise on the power supply. However, in some cases, particularly where noise is present at the 140 kHz internal clock frequency (or any harmonic thereof), noise on the supply may cause interference on the ADXL321 output. If additional decoupling is needed, a 100 Ω (or smaller) resistor or ferrite bead may be inserted in the supply line. Additionally, a larger bulk bypass capacitor (in the 1 µF to 4.7 µF range) may be added in parallel to C DC.
+
+## SETTING THE BANDWIDTH USING CX AND CY
+
+The ADXL321 has provisions for band-limiting the XOUT and YOUT pins. Capacitors must be added at these pins to implement low-pass filtering for antialiasing and noise reduction. The equation for the 3 dB bandwidth is
+
+<!-- formula-not-decoded -->
+
+or more simply,
+
+<!-- formula-not-decoded -->
+
+The tolerance of the internal resistor (RFILT) typically varies as much as ±15% of its nominal value (32 kΩ), and the bandwidth varies accordingly. A minimum capacitance of 2000 pF for CX and CY is required in all cases.
+
+Table 5. Filter Capacitor Selection, CX and CY
+
+| Bandwidth (Hz) | Capacitor (µF) |
+| - | - |
+| 1 | 4.7 |
+| 10 | 0.47 |
+| 50 | 0.10 |
+| 100 | 0.05 |
+| 200 | 0.027 |
+| 500 | 0.01 |
+
+## SELF-TEST
+
+The ST pin controls the self-test feature. When this pin is set to VS, an electrostatic force is exerted on the accelerometer beam. The resulting movement of the beam allows the user to test if the accelerometer is functional. The typical change in output is 315 m g (corresponding to 18 mV). This pin may be left opencircuit or connected to common (COM) in normal use.
+
+The ST pin should never be exposed to voltages greater than VS + 0.3 V . If this cannot be guaranteed due to the system design (for instance, if there are multiple supply voltages), then a low VF clamping diode between ST and VS is recommended.
+
+## DESIGN TRADE-OFFS FOR SELECTING FILTER CHARACTERISTICS: THE NOISE/BW TRADE-OFF
+
+The accelerometer bandwidth selected ultimately determines the measurement resolution (smallest detectable acceleration). Filtering can be used to lower the noise floor, which improves the resolution of the accelerometer. Resolution is dependent on the analog filter bandwidth at X OUT and YOUT.
+
+The output of the ADXL321 has a typical bandwidth of 2.5 kHz. The user must filter the signal at this point to limit aliasing errors. The analog bandwidth must be no more than half the A/D sampling frequency to minimize aliasing. The analog bandwidth may be further decreased to reduce noise and improve resolution.
+
+The ADXL321 noise has the characteristics of white Gaussian noise, which contributes equally at all frequencies and is described in terms of µ g /√Hz (the noise is proportional to the square root of the accelerometer's bandwidth). The user should limit bandwidth to the lowest frequency needed by the application in order to maximize the resolution and dynamic range of the accelerometer.
+
+With the single-pole, roll-off characteristic, the typical noise of the ADXL321 is determined by
+
+<!-- formula-not-decoded -->
+
+At 100 Hz bandwidth the noise will be
+
+<!-- formula-not-decoded -->
+
+Often, the peak value of the noise is desired. Peak-to-peak noise can only be estimated by statistical methods. A factor of 6 is generally used to convert rms to peak-to-peak. Table 6 is useful for estimating the probabilities of exceeding various peak values, given the rms value.
+
+## Table 6. Estimation of Peak-to-Peak Noise
+
+| Peak-to-Peak Value | %ofTimeThat Noise Exceeds Nominal Peak-to-Peak Value |
+| - | - |
+| 2 × rms | 32 |
+| 4 × rms | 4.6 |
+| 6 × rms | 0.27 |
+| 8 × rms | 0.006 |
+
+Peak-to-peak noise values give the best estimate of the uncertainty in a single measurement. Table 7 gives the typical noise output of the ADXL321 for various CX and CY values.
+
+Table 7. Filter Capacitor Selection (CX, CY)
+
+| Bandwidth (Hz) | C X , C Y (µF) | RMSNoise (m g ) | Peak-to-Peak Noise Estimate ( mg ) |
+| - | - | - | - |
+| 10 | 0.47 | 1.3 | 7.8 |
+| 50 | 0.1 | 2.9 | 17.4 |
+| 100 | 0.047 | 4 | 24 |
+| 500 | 0.01 | 9.1 | 54.6 |
+
+## USE WITH OPERATING VOLTAGES OTHER THAN 3 V
+
+The ADXL321 is tested and specified at VS = 3 V; however, it can be powered with VS as low as 2.4 V or as high as 6 V . Note that some performance parameters change as the supply voltage is varied.
+
+The ADXL321 output is ratiometric, so the sensitivity (or scale factor) varies proportionally to supply voltage. At VS = 5 V , the sensitivity is typically 100 mV/ g . At VS = 2.4 V , the sensitivity is typically 45 mV/ g .
+
+The zero g bias output is also ratiometric, so the zero g output is nominally equal to VS/2 at all supply voltages.
+
+The output noise is not ratiometric but is absolute in volts; therefore, the noise density decreases as the supply voltage increases. This is because the scale factor (mV/ g ) increases while the noise voltage remains constant. At VS = 5 V , the noise density is typically 190 µ g /√Hz, while at VS = 2.4 V , the noise density is typically 400 µ g /√Hz,
+
+Self-test response in g is roughly proportional to the square of the supply voltage. However, when ratiometricity of sensitivity is factored in with supply voltage, the self-test response in volts is roughly proportional to the cube of the supply voltage. For example, at VS = 5 V , the self-test response for the ADXL321 is approximately 80 mV. At VS = 2.4 V , the self-test response is approximately 8 mV.
+
+The supply current decreases as the supply voltage decreases. Typical current consumption at VS = 5 V is 750 µA, and typical current consumption at VS = 2.4 V is 350 µA.
+
+## USE AS A DUAL-AXIS TILT SENSOR
+
+An accelerometer is most sensitive to tilt when its sensitive axis is perpendicular to the force of gravity (that is, when it is parallel to the earth's surface). At this orientation, its sensitivity to changes in tilt is highest. When the accelerometer is oriented on axis to gravity (near its +1 g or -1 g reading), the change in output acceleration per degree of tilt is negligible. When the accelerometer is perpendicular to gravity, its output changes nearly 17.5 m g per degree of tilt. At 45°, its output changes at only 12.2 m g per degree of tilt, and resolution declines.
+
+## Converting Acceleration to Tilt
+
+When the accelerometer is oriented so both its X-axis and Y-axis are parallel to the earth's surface, it can be used as a 2axis tilt sensor with both a roll axis and pitch axis. Once the output signal from the accelerometer has been converted to an acceleration that varies between -1 g and +1 g , the output tilt in degrees is calculated as
+
+PITCH = arcsine( AX /1 g )
+
+ROLL = arcsine( AY /1 g )
+
+Be sure to account for overranges. It is possible for the accelerometers to output a signal greater than ±1 g due to vibration, shock, or other accelerations.
+
+## OUTLINE DIMENSIONS
+
+<!-- image -->
+
+* STACKED DIE WITH GLASS SEAL.
+
+Figure 21. 16-Lead Lead Frame Chip Scale Package [MQ\_LFCSP\_LQ] 4 mm × 4 mm Body, Thick Quad (CP-16-5a*) Dimensions shown in millimeters (Drawing Not to Scale)
+
+## ORDERING GUIDE
+
+| Model | Measurement Range | Specified Voltage (V) | Temperature Range | Package Description | Package Option |
+| - | - | - | - | - | - |
+| ADXL321JCP 1 | ±18 g | 3 | -20°C to +70°C | 16-Lead LFCSP_LQ | CP-16-5a |
+| ADXL321JCP-REEL | ±18 g | 3 | -20°C to +70°C | 16-Lead LFCSP_LQ | CP-16-5a |
+| ADXL321EB |  |  |  | Evaluation Board |  |
+
+072606-A
+
+## NOTES
+
+| ADXL321 |
+| - |
+
+## NOTES
+
+<!-- image -->
