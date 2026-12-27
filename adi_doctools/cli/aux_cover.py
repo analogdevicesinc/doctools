@@ -230,12 +230,13 @@ def _generate_cover_pdf(seed, width=595, height=842, theme='light'):
 
 
 def generate_latex_cover(outdir: str, title: str, description: str, author: str,
-                         version: str, theme: str = 'light') -> str:
+                         version: str, theme: str = 'light', logo: str = '') -> str:
     """
     Generate a PDF cover for xelatex builds.
 
     Writes ``_cover.pdf`` to *outdir* and returns a LaTeX string
-    suitable for use as ``latex_elements['maketitle']``.
+    suitable for use as ``latex_elements['maketitle']``. *logo* is an image
+    path relative to *outdir*, shown above the title.
     """
     import os
 
@@ -267,6 +268,8 @@ def generate_latex_cover(outdir: str, title: str, description: str, author: str,
         '  }\n'
         '  \\vspace*{\\fill}\n'
         '  \\begin{flushright}\n'
+        + ('    \\includegraphics[height=3cm,keepaspectratio]{' + logo + '}\\par\n'
+           '    \\vspace{1cm}\n' if logo else '') +
         '    {\\color{white}\\fontsize{36}{44}\\selectfont\\sffamily\\bfseries ' + t + '\\par}\n'
         '    \\vspace{0.5cm}\n'
         + d +

@@ -175,6 +175,56 @@ def pixel_size(data):
     return None
 
 
+def copy_image(source, output, name):
+    """Copy an image to output/assets/<name>, converting SVG to PDF. Returns
+    the asset path relative to output, or None if it can't be included."""
+    is_svg = source.suffix.lower() == '.svg'
+    asset = f'assets/{name}{".pdf" if is_svg else source.suffix.lower()}'
+    target = output / asset
+    if not is_svg:
+        shutil.copyfile(source, target)
+    elif shutil.which('rsvg-convert'):
+        subprocess.run(['rsvg-convert', '-f', 'pdf', '-o', str(target), str(source)], check=True)
+    else:
+        try:
+            from ..tool.svg import svg_to_pdf
+            svg_to_pdf(source, target)
+        except ImportError:
+            logger.warning('Install rsvg-convert or adi-doctools[pdf] to include SVG images: %s', source.name)
+            return None
+    return asset
+
+
+def tex_escape(text):
+    """Escape text for use in LaTeX."""
+    special = {'\\': r'\textbackslash{}', '&': r'\&', '%': r'\%', '$': r'\$',
+               '#': r'\#', '_': r'\_', '{': r'\{', '}': r'\}',
+               '~': r'\textasciitilde{}', '^': r'\textasciicircum{}'}
+    return ''.join(special.get(char, char) for char in text)
+
+
+def copyright_tex(config):
+    """The site's copyright, which can contain HTML such as &copy;, as plain
+    text for the page footer."""
+    text = config.get('copyright') or ''
+    if text:
+        text = ' '.join(html.fragment_fromstring(text, create_parent='div').text_content().split())
+    return '\\makeatletter\n\\def\\adi@copyright{' + tex_escape(text) + '}\n\\makeatother\n'
+
+
+def cover_logo(config, site_dir, output):
+    """Copy extra.pdf_logo, a path in the built site, for the cover."""
+    logo = (config.get('extra') or {}).get('pdf_logo')
+    if not logo:
+        return ''
+    source = (site_dir / logo.lstrip('/')).resolve()
+    if not source.is_relative_to(site_dir) or not source.is_file():
+        logger.warning('pdf_logo not found in the built site: %s', logo)
+        return ''
+    (output / 'assets').mkdir(exist_ok=True)
+    return copy_image(source, output, 'cover-logo') or ''
+
+
 def image_size(source):
     """(share of the text width, height in inches) for a raster image, from
     its pixel size at IMAGE_DPI and up to 90% of the text width, or None.
@@ -305,22 +355,7 @@ class PageConverter:
                 img.set('data-height-in', f'{height_in:.2f}')
 
     def _copy_image(self, source):
-        suffix = source.suffix.lower()
-        is_svg = suffix == '.svg'
-        asset = f'assets/image-{len(self.images) + 1}{".pdf" if is_svg else suffix}'
-        output = self.output / asset
-        if not is_svg:
-            shutil.copyfile(source, output)
-        elif shutil.which('rsvg-convert'):
-            subprocess.run(['rsvg-convert', '-f', 'pdf', '-o', str(output), str(source)], check=True)
-        else:
-            try:
-                from ..tool.svg import svg_to_pdf
-                svg_to_pdf(source, output)
-            except ImportError:
-                logger.warning('Install rsvg-convert or adi-doctools[pdf] to include SVG images: %s', source.name)
-                return None
-        return asset
+        return copy_image(source, self.output, f'image-{len(self.images) + 1}')
 
     def _ids_and_links(self, root, page, page_id):
         for el in root.xpath('.//*[@id]'):
@@ -462,13 +497,16 @@ def zensical_to_latex(args):
         output.mkdir(parents=True, exist_ok=True)
         combine_pages(config, site_dir, output)
         (output / 'fonts.tex').write_text(fonts_tex(), encoding='utf-8')
-        cover = generate_latex_cover(str(output), title, description, author, args.version)
+        (output / 'copyright.tex').write_text(copyright_tex(config), encoding='utf-8')
+        logo = cover_logo(config, site_dir, output)
+        cover = generate_latex_cover(str(output), title, description, author, args.version, logo=logo)
         (output / 'cover.tex').write_text(cover + '\\pagenumbering{roman}\n', encoding='utf-8')
         subprocess.run([
             pandoc, 'combined.html', '-f', 'html', '-t', 'latex', '-s', '-o', 'document.tex',
             '--top-level-division=part', '--number-sections', '--toc', '--toc-depth=2',
             '--lua-filter', str(THEME / 'latex.lua'),
             '--include-in-header', 'fonts.tex',
+            '--include-in-header', 'copyright.tex',
             '--include-in-header', str(THEME / 'preamble.tex'),
             '--include-before-body', 'cover.tex',
             '-V', 'documentclass=report', '-V', 'classoption=oneside',
