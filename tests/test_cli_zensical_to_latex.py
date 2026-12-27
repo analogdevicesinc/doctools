@@ -5,7 +5,12 @@ import pytest
 from lxml import html
 
 from adi_doctools.cli import entry_point
-from adi_doctools.cli.zensical_to_latex import combine_pages, copyright_tex, cover_logo, read_config
+from adi_doctools.cli.zensical_to_latex import (
+    combine_pages,
+    copyright_tex,
+    cover_logo,
+    read_config,
+)
 
 
 @pytest.fixture
