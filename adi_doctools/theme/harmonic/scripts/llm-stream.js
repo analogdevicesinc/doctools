@@ -150,7 +150,8 @@ export function mockStream (turns, onEvent, onEnd, {thinking} = {}) {
 
 const statelessServers = new Set()
 const TOOL_ROUNDS = 8
-const INSTRUCTIONS = 'Reply in Markdown, links like "see [Some Website](https://example.com)". Prefer documentation pages over source code. Don\'t reply from memory'
+const INSTRUCTIONS = 'Reply in Markdown, links like "see [Some Website](https://example.com)". Prefer documentation pages over source code. Don\'t reply from memory. ' +
+  'Start with a light search_docs, only the part or feature name, not with search_repos.'
 const FINAL_ROUND = {type: 'message', role: 'user', content: 'Answer now with what you found. Do not call tools.'}
 
 // Some chat templates accept only a single system message, first.

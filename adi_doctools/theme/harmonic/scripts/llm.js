@@ -448,7 +448,8 @@ function searchTool (search) {
       properties: {
         query: {
           type: 'string',
-          description: 'Keywords, like part names. Avoid questions.',
+          description: 'Few keywords, like part names. Avoid questions. Name repositories in repositories, not here: ' +
+            '"ad1234" with ["linux", "no-OS"], not "ad1234 linux no-OS driver".',
         },
         repositories: {
           type: 'array',
