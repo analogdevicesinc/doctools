@@ -36,10 +36,11 @@ export function githubTools () {
       query: str('Keywords, search qualifiers allowed, like repo:linux is:pr.'),
     }, ['query'], async ({query}, signal) => {
       const items = await search('issues', query.replace(/\brepo:(?!\S*\/)/g, `repo:${ORG}/`), signal)
-      return {output: items.map(i => ({
+      const output = items.map(i => ({
         repo: i.repository_url.split('/').pop(), number: i.number, pr: !!i.pull_request,
         state: i.state, title: i.title, url: i.html_url, body: cut(i.body, 300),
-      })), display: {count: items.length}}
+      }))
+      return {output, display: {count: items.length, repos: output.map(i => i.repo)}}
     }),
     tool('search_repos', `Search the repositories of github.com/${ORG} by name, description and topics. Part numbers rarely match, use search_issues for those.`, {
       query: str('Keywords.'),

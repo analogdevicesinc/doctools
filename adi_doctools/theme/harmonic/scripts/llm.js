@@ -368,10 +368,16 @@ function createUserMessage (turn, text, files = []) {
   return msg
 }
 
+/* "query" in "repos", count results. */
+function searched (query, repos, count) {
+  const names = [...new Set(repos ?? [])].sort().join(', ')
+  return `"${query}"` + (names ? ` in "${names}"` : '') + (count === undefined ? '' : `, ${count} results`)
+}
+
 function githubViews () {
   const target = label => (input, output) => output?.url ? createLink(output.url, label(input, output)) :
     DOM.new('span', {textContent: label(input, output)})
-  const query = kind => (input, output) => `GitHub ${kind} “${input.query}”` + (output ? `, ${output.count} results` : '')
+  const query = kind => (input, output) => `GitHub ${kind} ${searched(input.query, output?.repos, output?.count)}`
   const path = input => `${input.repo}/${input.path ?? ''}`
   const item = (input, output) => `${input.repo}#${input.number}` + (output ? ` ${output.title}` : '')
   return {
@@ -394,7 +400,9 @@ const TOOL_VIEWS = {
     running: 'Searching',
     done: 'Searched',
     target: (input, output) => DOM.new('span', {
-      textContent: output ? `“${input.query}”, ${output.results?.length ?? 0} results` : `“${input.query}”`,
+      textContent: searched(input.query,
+        output?.results?.length ? output.results.map(r => r.repository).filter(Boolean) : input.repositories,
+        output && (output.results?.length ?? 0)),
     }),
   },
   ...githubViews(),
@@ -402,7 +410,7 @@ const TOOL_VIEWS = {
     running: 'Searching',
     done: 'Searched',
     target: (input, output) => DOM.new('span', {
-      textContent: `technical docs “${input.query}”` + (output ? `, ${output.count} results` : ''),
+      textContent: `technical docs "${input.query}"` + (output ? `, ${output.count} results` : ''),
     }),
   },
   read_technical_doc: {
@@ -416,8 +424,8 @@ const TOOL_VIEWS = {
     running: 'Searching',
     done: 'Searched',
     target: (input, output) => output?.url ?
-      createLink(output.trace, `${output.name} for “${input.pattern}”, ${output.count} matches`) :
-      DOM.new('span', {textContent: `${input.path.split('/').pop()} for “${input.pattern}”`}),
+      createLink(output.trace, `${output.name} for "${input.pattern}", ${output.count} matches`) :
+      DOM.new('span', {textContent: `${input.path.split('/').pop()} for "${input.pattern}"`}),
   },
 }
 const DEFAULT_TOOL_VIEW = {running: 'Calling', done: 'Called', target: () => null}
@@ -463,7 +471,7 @@ function searchTool (search) {
       return {
         output: results.map(({repository, title, url, text}) =>
           ({repository, title, url, text: text.slice(0, SEARCH_TEXT_MAX)})),
-        display: {results: results.map(({title, url}) => ({title, url}))},
+        display: {results: results.map(({repository, title, url}) => ({repository, title, url}))},
       }
     },
   }
